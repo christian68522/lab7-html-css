@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabla</title>
+  <style>
+    body {
+      font-family: "Trebuchet MS", Tahoma, Arial, sans-serif;
+      background-color: #f1f8ff;
+      margin: 40px;
+    }
+
+    h1 { 
+      text-align: center; 
+      color: #0f3d2e; 
+    }
+
+    table {
+      width: 70%;
+      margin: 20px auto;
+      border-collapse: separate;
+      border-spacing: 0;
+      box-shadow: 0 8px 20px rgba(0,0,0,.08);
+      background: #ffffff;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #e2e8f0;
+    }
+
+    thead { 
+      background: #16a34a; 
+      color: #fff; 
+    }
+
+    th, td { 
+      padding: 14px 16px; 
+      text-align: center; 
+    }
+
+    tbody tr:nth-child(even) { 
+      background: #f8fafc; 
+    }
+
+    tbody tr:hover { 
+      background: #fef9c3; 
+      cursor: pointer; 
+    }
+
+    tfoot { 
+      background: #ecfccb; 
+      font-weight: 700; 
+      color: #0f3d2e; 
+    }
+
+    tfoot td { 
+      text-align: right; 
+      padding-right: 20px; 
+    }
+  </style>
+</head>
+<body>
+  <h1>Tabla de Estudiantes</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>Edad</th>
+        <th>Carrera</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Ignacio</td>
+        <td>22</td>
+        <td>Ingeniería</td>
+      </tr>
+      <tr>
+        <td>Rebeca</td>
+        <td>23</td>
+        <td>Sistemas</td>
+      </tr>
+      <tr>
+        <td>Lionel</td>
+        <td>21</td>
+        <td>Arquitectura</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="3">Total de estudiantes: 3</td>
+      </tr>
+    </tfoot>
+  </table>
+</body>
+</html>
